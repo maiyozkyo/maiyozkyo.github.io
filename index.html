@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoang Buu | Freelance Developer</title>
+<meta name="description" content="Hoang Buu, freelance developer in Vietnam: .NET APIs, Angular front ends, AI agents and automation, Shopify work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top">hoang<span>.buu</span></a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <p class="eyebrow mono">&gt; freelance developer · Vietnam (GMT+7)</p>
+  <h1>Hoang Buu</h1>
+  <p class="typed mono"><span class="prompt">$ build</span> <span id="typed">.NET APIs</span><span class="caret" aria-hidden="true"></span></p>
+  <p class="lead">.NET APIs, Angular front ends, AI agents and automation, Shopify work.</p>
+  <div class="cta">
+    <a class="btn primary" href="#projects">See projects</a>
+    <a class="btn" href="https://contra.com/hoang_buu_wctxhu7k">Hire me on Contra</a>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <h2><span class="mono">01</span> About</h2>
+  <div class="glass about">
+    <p>Hi, I'm Hoang Buu, a freelance developer based in Vietnam. I have 4+ years of building production .NET systems, including the backend of a consumer mobile app that is live on iOS and Android.</p>
+    <p>I like small, clear jobs with a good spec, and I'm happy to start with a quick demo. Everything I deliver is reviewed by me before it goes to you. I work remotely in English and I'm a native Vietnamese speaker.</p>
+  </div>
+</section>
+
+<section id="services" class="reveal">
+  <h2><span class="mono">02</span> Services</h2>
+  <div class="grid services">
+    <article class="glass">
+      <h3>.NET APIs and back ends</h3>
+      <p>ASP.NET Core Web API, auth, PostgreSQL, Redis, background jobs, integrations.</p>
+    </article>
+    <article class="glass">
+      <h3>Angular front ends</h3>
+      <p>Clean web UI built in code, from your design or an existing site.</p>
+    </article>
+    <article class="glass">
+      <h3>AI agents and automation</h3>
+      <p>Workflows with Claude, Gemini and other LLM APIs: tool use, multi-agent setups, voice-to-order.</p>
+    </article>
+    <article class="glass">
+      <h3>Shopify work</h3>
+      <p>Store admin and setup, product uploads from a sheet or CSV, API integrations and custom pages outside the theme.</p>
+    </article>
+    <article class="glass">
+      <h3>English and Vietnamese translation</h3>
+      <p>Documents, app and website strings, subtitles. Native Vietnamese, professional English.</p>
+    </article>
+    <article class="glass">
+      <h3>Excel, Google Sheets and Apps Script</h3>
+      <p>Formulas, cleanup and automation for your spreadsheets.</p>
+    </article>
+    <article class="glass">
+      <h3>Website QA testing</h3>
+      <p>Test plans, desktop and mobile checks, bug reports with screenshots or video, and Playwright end-to-end tests.</p>
+    </article>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h2><span class="mono">03</span> Projects</h2>
+  <div class="grid projects">
+    <article class="card glow">
+      <img src="images/shoptemplate.jpg" width="1400" height="987" loading="lazy" alt="ShopTemplate dashboard with revenue, order count and a daily sales chart, using demo data">
+      <div class="body">
+        <h3>ShopTemplate</h3>
+        <p>Store management system with POS, orders, products, reports and a customer portal. Staff can speak an order in Vietnamese and Gemini turns it into a draft order. .NET 10 API and Angular.</p>
+      </div>
+    </article>
+    <article class="card glow">
+      <img src="images/shopconsole.jpg" width="1400" height="1050" loading="lazy" alt="ShopConsole showing a new store being provisioned step by step">
+      <div class="body">
+        <h3>ShopConsole</h3>
+        <p>A console that sets up a new store in one click on Google Cloud (Cloud Run service, Neon database, Cloudflare), with live progress.</p>
+      </div>
+    </article>
+    <article class="card glow">
+      <img src="images/cloudrun-pipeline.jpg" width="1400" height="1050" loading="lazy" alt="Diagram of a Docker and Google Cloud Run deployment pipeline">
+      <div class="body">
+        <h3>Docker and Cloud Run pipeline</h3>
+        <p>Multi-stage Dockerfiles, non-root images, Cloud Build building 3 images in parallel, database migrations as a Cloud Run Job, and scale-to-zero (about $0 when idle).</p>
+      </div>
+    </article>
+    <article class="card glow">
+      <img src="images/claude-agent-office.jpg" width="1400" height="1050" loading="lazy" alt="3D office view where each desk shows a Claude Code agent with its status and task">
+      <div class="body">
+        <h3>claude-agent-office</h3>
+        <p>Open source. A live 3D office of a team of Claude Code agents, each showing its role, status and current task.</p>
+        <a class="link" href="https://github.com/maiyozkyo/claude-agent-office">View on GitHub &rarr;</a>
+      </div>
+    </article>
+    <article class="card glow textcard">
+      <div class="body">
+        <p class="mono tag">&gt; agent_orchestrator</p>
+        <h3>AgentOrchestrator</h3>
+        <p>Runs Claude Code agents per project from Telegram, with queues, progress reports and git worktree isolation.</p>
+      </div>
+    </article>
+    <article class="card glow">
+      <img src="images/saigon-thread.jpg" width="1440" height="1080" loading="lazy" alt="Saigon Thread demo Shopify store home page with a hero banner">
+      <div class="body">
+        <h3>Saigon Thread <span class="badge">demo</span></h3>
+        <p>A demo Shopify store for a fictional brand, not client work. The free Dawn theme customized through settings, collections, and product import by an Admin API script and CSV.</p>
+        <a class="link" href="https://github.com/maiyozkyo/shopify-shirt-shop">View on GitHub &rarr;</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2><span class="mono">04</span> Skills</h2>
+  <div class="glass skills">
+    <div><h3>Core</h3><ul class="chips"><li>.NET (C#)</li><li>ASP.NET Core Web API</li><li>ASP.NET Core MVC</li><li>Angular</li><li>TypeScript</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li></ul></div>
+    <div><h3>Also in production work</h3><ul class="chips"><li>EF Core</li><li>Dapper</li><li>SignalR</li><li>JWT</li><li>RabbitMQ</li><li>SQL Server</li><li>AWS S3</li><li>OTP, QR login, TOTP/2FA</li></ul></div>
+    <div><h3>AI and automation</h3><ul class="chips"><li>Claude</li><li>Gemini</li><li>LLM APIs</li><li>Tool use</li><li>Multi-agent workflows</li><li>Voice-to-order</li></ul></div>
+    <div><h3>Cloud and delivery</h3><ul class="chips"><li>Docker</li><li>Google Cloud Run</li><li>Cloud Build</li><li>Artifact Registry</li><li>Secret Manager</li><li>Cloudflare Pages</li><li>Neon Postgres</li></ul></div>
+    <div><h3>Smaller, well-scoped work</h3><ul class="chips"><li>Python scripts and scraping</li><li>Laravel fixes</li><li>WordPress theme edits</li><li>Shopify (day job)</li><li>Playwright</li></ul></div>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2><span class="mono">05</span> Contact</h2>
+  <div class="glass contact">
+    <p>Have a small job or an idea you'd like to try? I'd love to hear about it. The best way to reach me is my Contra profile, and you can see my code on GitHub.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://contra.com/hoang_buu_wctxhu7k">Contra profile</a>
+      <a class="btn" href="https://github.com/maiyozkyo">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><p class="mono">&copy; Hoang Buu · Vietnam (GMT+7)</p></footer>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var words=['.NET APIs','AI agents','automations','Shopify stores','Angular apps'];
+  var el=document.getElementById('typed');
+  if(!reduce){
+    var w=0,c=words[0].length,del=true;
+    (function tick(){
+      if(del){c--; if(c<=0){del=false;w=(w+1)%words.length;c=0;}}
+      else{c++; if(c>=words[w].length){el.textContent=words[w];del=true;return setTimeout(tick,1600);}}
+      el.textContent=words[w].slice(0,c);
+      setTimeout(tick,del?40:75);
+    })();
+  }
+  var items=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window && !reduce){
+    document.documentElement.classList.add('js');
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.05});
+    items.forEach(function(i){io.observe(i);});
+  }
+  var cv=document.getElementById('bg'),ctx=cv.getContext('2d'),W,H,pts=[],dpr=Math.min(window.devicePixelRatio||1,2);
+  function size(){W=cv.width=innerWidth*dpr;H=cv.height=innerHeight*dpr;cv.style.width=innerWidth+'px';cv.style.height=innerHeight+'px';
+    var n=Math.round(Math.min(70,innerWidth/18));pts=[];for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25*dpr,vy:(Math.random()-.5)*.25*dpr});}
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    var L=140*dpr;
+    for(var i=0;i<pts.length;i++){var p=pts[i];
+      if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+      ctx.fillStyle='rgba(120,220,255,.7)';ctx.beginPath();ctx.arc(p.x,p.y,1.4*dpr,0,6.283);ctx.fill();
+      for(var j=i+1;j<pts.length;j++){var q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.sqrt(dx*dx+dy*dy);
+        if(d<L){ctx.strokeStyle='rgba(140,120,255,'+(0.22*(1-d/L))+')';ctx.lineWidth=dpr;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}}}
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  size();draw();
+  addEventListener('resize',function(){size();if(reduce)draw();});
+})();
+</script>
+</body>
+</html>
