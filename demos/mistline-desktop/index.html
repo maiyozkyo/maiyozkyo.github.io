@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistline Coffee — Desktop Theme Demo | Hoang Buu</title>
+<meta name="description" content="Custom Liquid sections built on Dawn for a fictional coffee brand on a Shopify development store, desktop view.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="data:,">
+<style>
+.demo-wrap{padding:48px 0 24px}
+.demo-wrap h1{font-size:clamp(28px,5vw,44px);margin-bottom:20px}
+.demo-player{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.demo-player video{width:100%;max-height:78vh;border-radius:12px;background:#000;display:block;margin:0 auto}
+.demo-info{margin-top:20px}
+.demo-info p{margin:0 0 12px;max-width:760px}
+.demo-info .disclaimer{color:var(--cyan);font-size:15px;margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="../../">hoang<span>.buu</span></a>
+  <nav aria-label="Main">
+    <a href="../../#projects">Projects</a>
+    <a href="../../#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="demo-wrap">
+    <p class="eyebrow mono">&gt; demo / mistline-desktop</p>
+    <h1>Mistline Coffee &mdash; Desktop Theme Demo</h1>
+    <div class="demo-player">
+      <video controls playsinline preload="metadata" poster="poster.jpg">
+        <source src="mistline-desktop.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="glass demo-info">
+      <p>Custom Liquid sections built on Dawn for a fictional coffee brand on a Shopify development store, shown on desktop. Features a misty hero with altitude pins, a scroll-driven phin brewing timeline, interactive product cards, and a brew guide.</p>
+      <p class="disclaimer mono">Demo project on my own development store with test data. Not client work.</p>
+    </div>
+    <div class="cta">
+      <a class="btn" href="../../">&larr; Back to home</a>
+    </div>
+  </section>
+</main>
+
+<footer><p class="mono">&copy; Hoang Buu &middot; Vietnam (GMT+7)</p></footer>
+</body>
+</html>
